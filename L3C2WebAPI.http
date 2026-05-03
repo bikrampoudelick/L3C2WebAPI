@@ -1,0 +1,6 @@
+@L3C2WebAPI_HostAddress = http://localhost:5019
+
+GET {{L3C2WebAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
